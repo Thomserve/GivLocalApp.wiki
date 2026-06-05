@@ -61,7 +61,8 @@
 * Full plant dump export (all devices)
 * Register sweep export
 * Calculated State of Health for LV batteries (from BMS capacity data)
-* App Settings
+
+## App Settings
 * Theme: System, Light, or Dark
 * Smart Switch label mode: serial number, product name, or alternating
 * Average Plant SOC display for multi-battery systems
