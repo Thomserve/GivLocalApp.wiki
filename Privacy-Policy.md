@@ -1,5 +1,3 @@
-# **Privacy Policy**
-
 This privacy policy applies to the GivLocal app for mobile devices, together with any related services operated by Jonathan Thomson (collectively, the "Application"). Jonathan Thomson is hereby referred to as the "Service Provider".
 
 ## **What information does the Application obtain and how is it used?**
