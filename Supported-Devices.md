@@ -18,6 +18,8 @@
 - Gateway *(manages multiple AIO units)*
 - EMS *(monitoring and compensation controls; schedules managed at child inverter level)*
 
+**NOTE: EMS support is currently experimental/under heavy development.**
+
 ### Batteries
 - LV Battery *(up to 6 units per inverter)*
 - HV BCU (High Voltage Battery Control Unit)
