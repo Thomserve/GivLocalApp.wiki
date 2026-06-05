@@ -46,7 +46,7 @@
 * Restart inverter
 * Restart gateway and/or AIO units (for Gateway systems)
 
-## EV Charger Control (available features vary depending upon connection method - [OCPP](ocpp) is preferred)
+## EV Charger Control (available features vary depending upon connection method - [OCPP](ocpp-support) is preferred)
 * Start, stop, and ready charge state control
 * Plug & Go
 * Connector unlock
