@@ -133,6 +133,8 @@ Some devices or applications (such as servers, containers, or home automation sy
 
 ---
 
+### GivLocal Configuration
+
 Once Tailscale is installed, open GivLocal, turn on the Use Tailscale option and paste your auth key into the box provided then tap on "Connect" button. The app will register with Tailscale then connect to your tailnet. Only traffic from the app will be routed over the tailnet so the rest of your phone traffic will not be impacted.
 
 Once enabled, Tailscale should connect automatically when the app is launched, giving you full remote access outside of your network (you can leave it enabled permanently, it will work fine both inside and outside of your network over Tailscale).
