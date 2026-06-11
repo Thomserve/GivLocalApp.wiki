@@ -1,0 +1,3 @@
+The app can use port-forwarding to access your inverter(s) whilst outside of your network.
+
+Right of the bat I'm going to say I do not like nor advocate using this method - choosing a random port (does not guarantee safety)[https://en.wikipedia.org/wiki/Security_through_obscurity] when you expose your inverter to the internet. However, if you want to use this method, you can, but it's on you! I'm not even going to document how to set up port forwarding on your network, just how to enable it in the app.
