@@ -67,13 +67,13 @@ If you want other devices on your tailnet to access a local network (for example
 #### Windows
 
 1. Open a PowerShell window as Administrator.
-2. Run the following command, replacing the subnet with your own if different:
-```powershell
-   tailscale up --advertise-routes=192.168.100.0/24
-```
-3. You will also need to enable IP routing in Windows. In the same PowerShell window run:
+2. You will also need to enable IP routing in Windows. In the same PowerShell window run:
 ```powershell
    Set-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters" -Name "IPEnableRouter" -Value 1
+```
+3. Run the following command, replacing the subnet with your own if different:
+```powershell
+   tailscale up --advertise-routes=192.168.100.0/24
 ```
 4. Restart the device for the routing change to take effect.
 5. Approve the route in the admin console — see [Authorising a subnet route](#authorising-a-subnet-route-in-the-admin-console).
@@ -90,15 +90,17 @@ If you want other devices on your tailnet to access a local network (for example
 
 #### Linux
 
-1. Run the following command, replacing the subnet with your own if different:
-```bash
-   sudo tailscale up --advertise-routes=192.168.100.0/24
-```
-2. Enable IP forwarding for routing to work:
+1. Enable IP forwarding for routing to work:
 ```bash
    echo 'net.ipv4.ip_forward = 1' | sudo tee -a /etc/sysctl.d/99-tailscale.conf
    sudo sysctl -p /etc/sysctl.d/99-tailscale.conf
 ```
+
+2. Run the following command, replacing the subnet with your own if different:
+```bash
+   sudo tailscale up --advertise-routes=192.168.100.0/24
+```
+
 3. Approve the route in the admin console — see [Authorising a subnet route](#authorising-a-subnet-route-in-the-admin-console).
 
 ---
